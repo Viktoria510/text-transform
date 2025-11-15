@@ -1,0 +1,9 @@
+div.v{
+    text-transform: capitalize;
+}
+div.i{
+    text-transform: uppercase;
+}
+div.k{
+    text-transform: lowercase;
+}
